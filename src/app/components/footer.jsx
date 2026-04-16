@@ -12,7 +12,7 @@ export default function Footer() {
   const [active, setActive] = useState("home");
 
   return (
-    <footer className="fixed bottom-0 left-0 w-full bg-gray-200/80 backdrop-blur-md shadow-sm z-50 py-3">
+    <footer className="fixed bottom-0 left-0 w-full bg-gray-200/80 backdrop-blur-md shadow-sm z-50 py-3 mt-4">
       <div className="max-w-screen-md mx-auto px-4 py-2">
         <nav className="flex justify-center items-center gap-10">
           <AiOutlineHome
