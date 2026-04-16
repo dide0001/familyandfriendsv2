@@ -1,6 +1,8 @@
 import List from "./components/list";
 import { FaSearch } from "react-icons/fa";
 
+export const dynamic = "force-dynamic";
+
 async function getDogs() {
   const apiKey = process.env.DOG_API_KEY;
 
