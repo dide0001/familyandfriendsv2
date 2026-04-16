@@ -52,7 +52,7 @@ export default async function Page({
           name="search"
           placeholder="Search"
           defaultValue={search}
-          className="flex-1 bg-gray-100 rounded-full px-4 py-3 outline-none text-sm text-black placeholder:text-gray-500"
+          className="flex-1 bg-gray-100 rounded-full px-8 py-3 outline-none text-sm text-black placeholder:text-gray-500"
         />
       </form>
 
